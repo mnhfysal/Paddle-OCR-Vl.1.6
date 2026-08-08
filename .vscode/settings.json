@@ -1,0 +1,10 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\Fate\\paddleocr-vl\\venv\\Scripts\\python.exe",
+    "python.pythonPath": "C:\\Users\\Fate\\paddleocr-vl\\venv\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "terminal.integrated.env.windows": {
+        "VIRTUAL_ENV": "C:\\Users\\Fate\\paddleocr-vl\\venv",
+        "PATH": "C:\\Users\\Fate\\paddleocr-vl\\venv\\Scripts;${env:PATH}"
+    }
+}

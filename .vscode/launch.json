@@ -1,0 +1,40 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "▶ Run OCR GUI",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_ocr_gui.py",
+            "console": "integratedTerminal",
+            "python": "C:\\Users\\Fate\\paddleocr-vl\\venv\\Scripts\\python.exe"
+        },
+        {
+            "name": "🚀 Start API Server (port 8000)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "uvicorn",
+            "args": ["api.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"],
+            "console": "integratedTerminal",
+            "python": "C:\\Users\\Fate\\paddleocr-vl\\venv\\Scripts\\python.exe",
+            "justMyCode": false
+        },
+        {
+            "name": "🔍 Run OCR CLI on image (enter path)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/demo_ocr.py",
+            "args": ["${input:imagePath}"],
+            "console": "integratedTerminal",
+            "python": "C:\\Users\\Fate\\paddleocr-vl\\venv\\Scripts\\python.exe"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "imagePath",
+            "type": "promptString",
+            "description": "Path to image file (e.g. resume.png)",
+            "default": "resume.png"
+        }
+    ]
+}
